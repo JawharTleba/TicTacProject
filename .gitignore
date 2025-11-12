@@ -1,0 +1,10 @@
+## Ignore Visual Studio temporary files  
+  
+# Build results  
+[Dd]ebug/  
+[Rr]elease/  
+[Bb]in/  
+[Oo]bj/  
+.vs/  
+*.user  
+*.suo 
